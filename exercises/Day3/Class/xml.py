@@ -1,5 +1,3 @@
-import xml.etree.ElementTree as ET
-
 tree = ET.parse("student.xml")
 root = tree.getroot()
 

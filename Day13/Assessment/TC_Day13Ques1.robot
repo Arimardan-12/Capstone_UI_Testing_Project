@@ -1,3 +1,4 @@
+
 *** Settings ***
 Library           SeleniumLibrary
 
@@ -13,3 +14,5 @@ Verify Page Title And Screenshot
     Title Should Be    ${TITLE}
     Capture Page Screenshot
     Close Browser
+
+
